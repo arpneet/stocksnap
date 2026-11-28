@@ -188,7 +188,9 @@ def inventory_page():
         return
     st.caption("Quantities are total purchases. Sales are not tracked.")
     plain_table([{"Item": i["item_name"], "Code": i["item_code"], "HSN": i["hsn_code"],
-                  "Qty": i["quantity"], "Value": rupees(i["stock_value"])} for i in shown])
+                  "Qty": i["quantity"],
+                  "Latest Price/Unit": rupees(i["latest_price"]),
+                  "Value": rupees(i["stock_value"])} for i in shown])
 
     st.subheader("Item details")
     by_code = {i["item_code"]: i for i in shown}
