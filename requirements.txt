@@ -1,0 +1,4 @@
+streamlit>=1.45
+openpyxl>=3.1
+requests>=2.31
+pillow>=10

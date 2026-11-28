@@ -1,0 +1,5 @@
+.streamlit/secrets.toml
+stocksnap.db
+__pycache__/
+*.xlsx
+StockSnap_Backup_*.json
